@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Kasymov Junior</title></head>
+<body style="font-family:system-ui;text-align:center;padding:48px 16px">
+<p><a href="https://junior.kasymovlab.ru/">Открыть Kasymov Junior</a></p>
+<script>
+var path = location.pathname.replace(/^\/kasymov-junior/, '') || '/';
+var hash = location.hash;
+try {
+  var saved = localStorage.getItem('klj-claude:v1');
+  if (saved) hash += (hash ? '&' : '#') + 'klj=' + encodeURIComponent(saved);
+} catch (e) {}
+location.replace('https://junior.kasymovlab.ru' + path + location.search + hash);
+</script>
+</body></html>
